@@ -8,6 +8,18 @@ This case study presents the workflow, architecture and verified synthetic evide
 
 ![Synthetic match results showing an eligible tutor for a specific skill](images/01-matched-tutor.png)
 
+## A complete learning workflow
+
+Skill discovery, marketplace fulfillment and continuity solve separate problems. A learner needs a qualified tutor at an available time. The tutor needs a request that fits their expertise. Both need a reliable booking and a session record that supports follow-up. I designed and implemented the prototype, from SkillGraph-backed discovery and sessions to signed sandbox payments and reconciliation.
+
+| Explore | What is documented |
+| --- | --- |
+| [Product lifecycle](PRODUCT_LIFECYCLE.md) | SkillGraph, qualified supply, session delivery, immediate and delayed verification, Passport and continuity |
+| [System architecture](ARCHITECTURE.md) | React interface, FastAPI services, PostgreSQL and sandbox transaction boundaries |
+| [Business evaluation](BUSINESS_CASE.md) | Marketplace viability questions, buyer and tutor value, pilot design and unit-economics concepts |
+
+The six screenshots follow the verified synthetic journey. The repository is a case-study candidate. [Verification conditions and reproduction boundary](VALIDATION.md).
+
 ## How the workflow works
 
 | Step | Product decision | Evidence |

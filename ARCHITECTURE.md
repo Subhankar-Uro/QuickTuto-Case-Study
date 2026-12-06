@@ -3,7 +3,7 @@
 This diagram summarizes the implemented workflow at the disclosure level of the case study. It leaves internal policy, configuration and executable logic in the private application.
 
 ~~~mermaid
-flowchart LR
+flowchart TD
     UI[React learner and tutor views] --> API[FastAPI workflow]
     API --> M[Skill and availability matching]
     M --> B[Booking and session lifecycle]
